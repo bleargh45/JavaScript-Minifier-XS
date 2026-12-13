@@ -25,7 +25,7 @@ my @libs = (
 # Make sure we're not leaking memory when we minify
 foreach my $url (@libs) {
     subtest $url => sub {
-        my $js = qx{$curl --silent $url};
+        my $js = qx{$curl --silent --location $url};
         ok $js, 'got some JS to minify';
         no_leaks_ok { minify($js) } "no leaks when minifying; $url";
     };
