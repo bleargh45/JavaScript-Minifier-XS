@@ -1,6 +1,8 @@
 Revision history for Perl extension JavaScript::Minifier::XS.
 
 {{$NEXT}}
+    - CI now calls the shared "dzil-ci.yml" workflow from dzil-github-actions,
+      instead of carrying its own copy.
 
 0.16      2026-06-28 14:10:28-07:00 America/Vancouver
     - Fixes CVE-2026-56017, which caused Perl to SEGFAULT when calling
